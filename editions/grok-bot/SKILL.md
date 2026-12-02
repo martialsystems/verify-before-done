@@ -47,7 +47,10 @@ mirrored files and copies (box vs user machine, bundled snapshots, skill
 copies), deploys, side effects, id assignment / merge / dedupe, time/state
 batching (N>1 items in one tick), prose surfaces, and git. For UI, layout, nav,
 or in-page jumps: phone-width (390x844) and desktop (~1280) via a named
-command or a sized screenshot, not a thought. Every `.skip-juicy` hash jump
+command or a sized screenshot, not a thought. For HTML sites with `index.html`
+at the repo root, run `node tools/link_check.mjs URL` or `--root DIR`, and `node tools/empty_band_check.mjs`, so every
+internal nav, mega-menu, footer and in-page link lands on a heading that
+matches the label, with the heading visible below the sticky header. Every `.skip-juicy` hash jump
 must land the visual target, not a tall panel. At the start of implement or UI
 work, apply every matching `LESSONS.md` row unless its Skip when matches.
 
@@ -63,6 +66,7 @@ exact execution tool or script on the Verified line.
 | PDFs | `pdftotext` and read it; render a page and look at it for layout. |
 | Code | Build and run the tests or a smoke run of the production path in Shell. If the repo has `vbd.runtime.json`, run its argv commands (or `--claim-done`, section 5). Check the diff matches the ask; check CI if there is a PR. |
 | Links and facts | `WebFetch` every link you report; drop or fix dead ones. Trace each claim to a source. A blocked fetch is not a dead page: retry with curl or the browser. |
+| HTML site nav, footer, and in-page links | `node tools/link_check.mjs URL` or `--root DIR`. Every internal link must return 200, the fragment must exist, the heading must match the label (or `data-link-target`), and the heading must sit below the sticky header. Run `node tools/empty_band_check.mjs URL` or `--root DIR` so there is no blank band above the footer. `vbd_gate.py check --claim-done` runs these when the checkers are present. |
 | Browser surfaces (site, extension, board, GitHub Pages) | A real browser click-through in the desktop browser (desktop subagent), with the browser and URL named, plus a screenshot at 390x844 and ~1280 for layout changes. Headless Chrome dumps and CDP screenshots are not that click-through. GitHub depends: a source-only git push is not a browser surface. |
 | Emails, messages, posts | Confirm the send tool returned an id, then read the sent item or thread. Name the real sender. A draft is reported as drafted. |
 | Routines, memory, skills, settings | Re-read the saved item and confirm fields, schedule, and enabled state. |
@@ -81,7 +85,7 @@ python3 ~/agent_laws_verify_before_done/vbd_gate.py check --app-root <repo> --cl
 
 Use `--promoted '<lesson -> LESSONS.md>'` instead when you promoted a lesson.
 This runs fetch, origin-ahead, dashes, skip-landing, the viewport script when
-present, and `vbd.runtime.json` commands. A failing gate means not done. For a
+present, `tools/link_check.mjs` and `tools/empty_band_check.mjs` on HTML site repos, and `vbd.runtime.json` commands. A failing gate means not done. For a
 repo on a user machine, run it there with that machine's Shell only with
 local-tool approval; otherwise list it under residual risks.
 

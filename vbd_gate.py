@@ -25,6 +25,7 @@ import os
 import re
 import stat
 import subprocess
+import shutil
 import sys
 import time
 from datetime import datetime, timezone
@@ -304,6 +305,95 @@ def viewport_errors(root: Path, paths: Iterable[Path]) -> List[str]:
             proc.returncode, " | ".join(tail[-5:]) or "no output"
         )
     ]
+
+
+
+def link_check_errors(root: Path, paths: Iterable[Path]) -> List[str]:
+    """Run tools/link_check.mjs for HTML site repos so nav and footer labels land on matching headings."""
+    if not (root / "index.html").is_file():
+        return []
+    checker = None
+    candidates = [
+        root / "tools" / "link_check.mjs",
+        Path("/home/box/shared/standards/site-template/tools/link_check.mjs"),
+        Path("/workspace/site-qa/tools/link_check.mjs"),
+        Path("/workspace/site-template/tools/link_check.mjs"),
+    ]
+    env = os.environ.get("SITE_TEMPLATE_DIR")
+    if env:
+        candidates.insert(1, Path(env) / "tools" / "link_check.mjs")
+    for c in candidates:
+        if c.is_file():
+            checker = c
+            break
+    if checker is None:
+        return []
+    node = shutil.which("node")
+    if not node:
+        return ["link_check: node not found on PATH"]
+    try:
+        proc = subprocess.run(
+            [node, str(checker), "--root", str(root), "--width", "1440"],
+            cwd=str(root),
+            capture_output=True,
+            text=True,
+            timeout=420,
+        )
+    except subprocess.TimeoutExpired:
+        return ["link_check: timed out after 420s"]
+    if proc.returncode == 0:
+        return []
+    tail = ((proc.stdout or "") + (proc.stderr or "")).strip().splitlines()
+    return [
+        "link_check exit {0}: {1}".format(
+            proc.returncode, " | ".join(tail[-12:]) or "no output"
+        )
+    ]
+
+def empty_band_check_errors(root: Path, paths: Iterable[Path]) -> List[str]:
+    """Run tools/empty_band_check.mjs so HTML sites have no blank band above the footer."""
+    if not (root / "index.html").is_file():
+        return []
+    checker = None
+    candidates = [
+        root / "tools" / "empty_band_check.mjs",
+        Path("/home/box/shared/standards/site-template/tools/empty_band_check.mjs"),
+        Path("/workspace/site-qa/tools/empty_band_check.mjs"),
+        Path("/workspace/site-template/tools/empty_band_check.mjs"),
+    ]
+    env = os.environ.get("SITE_TEMPLATE_DIR")
+    if env:
+        candidates.insert(1, Path(env) / "tools" / "empty_band_check.mjs")
+    for c in candidates:
+        if c.is_file():
+            checker = c
+            break
+    if checker is None:
+        return []
+    node = shutil.which("node")
+    if not node:
+        return ["empty_band_check: node not found on PATH"]
+    try:
+        proc = subprocess.run(
+            [node, str(checker), "--root", str(root), "--widths", "390,1440,1920,2560"],
+            cwd=str(root),
+            capture_output=True,
+            text=True,
+            timeout=420,
+        )
+    except subprocess.TimeoutExpired:
+        return ["empty_band_check: timed out after 420s"]
+    if proc.returncode == 0:
+        return []
+    tail = ((proc.stdout or "") + (proc.stderr or "")).strip().splitlines()
+    return [
+        "empty_band_check exit {0}: {1}".format(
+            proc.returncode, " | ".join(tail[-12:]) or "no output"
+        )
+    ]
+
+
+
 
 
 def _as_text(blob: Any) -> str:
@@ -701,6 +791,43 @@ def run_checks(
     else:
         gates.append(_gate("viewport_sanity", ve))
         errs.extend(ve)
+
+    le = link_check_errors(root, paths)
+    checker_present = any(
+        (p / "link_check.mjs").is_file()
+        for p in (
+            root / "tools",
+            Path("/home/box/shared/standards/site-template/tools"),
+            Path("/workspace/site-qa/tools"),
+            Path("/workspace/site-template/tools"),
+        )
+    )
+    if not (root / "index.html").is_file():
+        gates.append(_gate("link_check", [], skipped=True, detail="no index.html at repo root"))
+    elif not checker_present:
+        gates.append(_gate("link_check", [], skipped=True, detail="no tools/link_check.mjs"))
+    else:
+        gates.append(_gate("link_check", le))
+        errs.extend(le)
+
+    be = empty_band_check_errors(root, paths)
+    empty_present = any(
+        (p / "empty_band_check.mjs").is_file()
+        for p in (
+            root / "tools",
+            Path("/home/box/shared/standards/site-template/tools"),
+            Path("/workspace/site-qa/tools"),
+            Path("/workspace/site-template/tools"),
+        )
+    )
+    if not (root / "index.html").is_file():
+        gates.append(_gate("empty_band_check", [], skipped=True, detail="no index.html at repo root"))
+    elif not empty_present:
+        gates.append(_gate("empty_band_check", [], skipped=True, detail="no tools/empty_band_check.mjs"))
+    else:
+        gates.append(_gate("empty_band_check", be))
+        errs.extend(be)
+
     return errs, gates
 
 

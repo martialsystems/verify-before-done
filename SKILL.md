@@ -48,7 +48,7 @@ batching (identical timestamps, N>1 in one tick), prose
 surfaces (README, docs, commits, user-facing strings), and git (fetch /  
 pull if ahead and clean / dirty+ahead / finish-later / push or why-not).  
 Phone-width must be a named command (martialsys boards:  
-`python3 viewer/scripts/viewport_sanity.py`). Thinking about mobile is not a check.
+`python3 viewer/scripts/viewport_sanity.py`). Thinking about mobile is not a check. For HTML sites with `index.html` at the repo root, also run `node tools/link_check.mjs URL` or `--root DIR` so every internal link lands on a heading that matches the label, below the sticky header, and `node tools/empty_band_check.mjs URL` or `--root DIR` so there is no blank band above the footer. `vbd_gate.py check --claim-done` runs those checks when the tools are present.
 
 ## Do not
 
