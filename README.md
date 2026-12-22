@@ -8,7 +8,7 @@ Current system (research register, 2026-08-24): [SYSTEM.md](./SYSTEM.md).
 
 Instructions for coding assistants: apply a high quality bar, check every path that can touch a change, pass over new work with the same rules, and fix bugs before reporting that the work is finished. Agents default to the fastest plausible stop. Polite phrasing ("please test your code") is not enough. VBD is two layers: structural report rules in the always-on prompt, and a harness that actually runs named commands when the repo opts in.
 
-Copyright (c) 2026 Martial Systems LLC. MIT license: see [LICENSE](./LICENSE).
+Copyright (c) 2026 Martial Systems LLC. MIT + NO CLAUDE License (MITNC-1.0): see [LICENSE](./LICENSE).
 
 <p align="right">
   <a href="https://ko-fi.com/martialgames"><img src="https://img.shields.io/badge/Donate-Ko--fi-ff5e5b?style=flat-square&logo=ko-fi&logoColor=white" alt="Donate on Ko-fi" /></a>
@@ -206,11 +206,11 @@ These rules were written after failures where continuous integration and a prima
 
 | | |
 |---|---|
-| License | [MIT](./LICENSE), including [audit/](./audit/LICENSE) |
+| License | [MIT + NO CLAUDE License (MITNC-1.0)](./LICENSE), including [audit/](./audit/LICENSE) |
 | Copyright | © 2026 Martial Systems LLC |
 | Notice | [NOTICE](./NOTICE) |
 
-Forks and reuse of the text are allowed under MIT. Do not present a fork as an official Martial Systems product without permission.
+Forks and reuse of the text are allowed under the MIT + NO CLAUDE License (MITNC-1.0). Do not present a fork as an official Martial Systems product without permission.
 
 ---
 

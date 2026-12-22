@@ -1,6 +1,6 @@
 # Verify Before Done: Grok Bot edition
 
-**Copyright (c) 2026 Martial Systems LLC.** MIT: see [LICENSE](../../LICENSE).
+**Copyright (c) 2026 Martial Systems LLC.** MIT + NO CLAUDE License (MITNC-1.0): see [LICENSE](../../LICENSE).
 
 Same policy as the pack (quality defaults, git first, interaction map, real
 checks, lesson promotion, report block), translated to the actions a Grok Bot

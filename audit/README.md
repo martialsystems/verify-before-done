@@ -1,6 +1,6 @@
 # Upgrade Audit (Verify Before Done module)
 
-Part of the **Verify Before Done** pack by Martial Systems LLC. MIT licensed, same as the rest of the pack ([LICENSE](LICENSE)). Privacy: [docs/PRIVACY.md](docs/PRIVACY.md).
+Part of the **Verify Before Done** pack by Martial Systems LLC. MIT + NO CLAUDE License (MITNC-1.0), same as the rest of the pack ([LICENSE](LICENSE)). Privacy: [docs/PRIVACY.md](docs/PRIVACY.md).
 
 When a new model generation ships, Upgrade Audit re-reads the **shipped** logic of every repo in your catalog, has a second agent try to refute each finding, and writes a PDF of the confirmed ones. It is Verify Before Done applied to code you already shipped.
 

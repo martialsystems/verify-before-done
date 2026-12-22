@@ -7,7 +7,7 @@ name = "upgrade-audit"
 version = "1.7.0"
 description = "Read-only fleet logic audit when a new Grok generation ships"
 requires-python = ">=3.9"
-license = {text = "MIT"}
+license = {text = "LicenseRef-MITNC-1.0"}
 dependencies = [
     "PyYAML>=6.0",
     "reportlab>=4.0",
