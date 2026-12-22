@@ -2,7 +2,7 @@
   "name": "verify-before-done",
   "version": "1.0.0",
   "description": "Verify Before Done: never claim done without checking the real result, plus Upgrade Audit, a read-only logic audit of your repos after a model upgrade with a verifier pass and PDF report.",
-  "license": "MIT",
+  "license": "MITNC-1.0",
   "author": {
     "name": "Martial Systems LLC",
     "email": "martialsys@gmail.com"

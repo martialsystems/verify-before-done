@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Martial Systems LLC. MIT License, see LICENSE.
+# Copyright (c) 2026 Martial Systems LLC. MIT + NO CLAUDE License (MITNC-1.0), see LICENSE.
 """Install the pack on this device and check that it can run."""
 
 from __future__ import annotations

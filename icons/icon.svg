@@ -1,6 +1,6 @@
 <!--
   Verify Before Done mark: interaction paths, then a check.
-  Copyright (c) 2026 Martial Systems LLC. MIT (same as the rule pack).
+  Copyright (c) 2026 Martial Systems LLC. MITNC-1.0 (same as the rule pack).
 -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Verify Before Done">
   <rect x="2" y="2" width="60" height="60" rx="14" fill="#1A1822"/>

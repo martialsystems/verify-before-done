@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Martial Systems LLC. MIT License, see LICENSE.
+# Copyright (c) 2026 Martial Systems LLC. MIT + NO CLAUDE License (MITNC-1.0), see LICENSE.
 """Collect a compact map of a shipped tree for the auditor."""
 
 from __future__ import annotations

@@ -1,6 +1,6 @@
 # Write from the data we have
 
-**Copyright (c) 2026 Martial Systems LLC.** MIT.
+**Copyright (c) 2026 Martial Systems LLC.** MITNC-1.0.
 
 **Scope:** every surface the assistant writes: chat replies, README/docs, site
 copy, PDFs, reports, commit messages, and generated drafts. Home-global and

@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Martial Systems LLC. MIT License, see LICENSE.
+# Copyright (c) 2026 Martial Systems LLC. MIT + NO CLAUDE License (MITNC-1.0), see LICENSE.
 """Per-device policy. Anyone who installs the pack chooses mode and kill."""
 
 from __future__ import annotations

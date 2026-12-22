@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Copyright (c) 2026 Martial Systems LLC. MIT.
+# Copyright (c) 2026 Martial Systems LLC. MITNC-1.0.
 """Verify-before-done gates: checks an agent (or you) can forget.
 
 Prose VBD cannot see a phone or remember to fetch. This command fails closed

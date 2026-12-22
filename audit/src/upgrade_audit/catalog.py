@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Martial Systems LLC. MIT License, see LICENSE.
+# Copyright (c) 2026 Martial Systems LLC. MIT + NO CLAUDE License (MITNC-1.0), see LICENSE.
 """Load and query catalog/repos.yaml."""
 
 from __future__ import annotations
@@ -198,7 +198,7 @@ def select_repos(catalog: Catalog, only: Optional[Sequence[str]] = None) -> List
 
 
 _CATALOG_HEADER = """\
-# Copyright (c) 2026 Martial Systems LLC. MIT License, see LICENSE.
+# Copyright (c) 2026 Martial Systems LLC. MIT + NO CLAUDE License (MITNC-1.0), see LICENSE.
 # Fleet scope. `upgrade-audit inventory --adopt` (per-user catalog) appends new owned
 # non-forks. Move a row to excluded (with a reason) if it is not a product.
 # Optional walk: family from catalog/walks.yaml when that file exists.

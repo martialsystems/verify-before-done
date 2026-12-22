@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Copyright (c) 2026 Martial Systems LLC. MIT.
+# Copyright (c) 2026 Martial Systems LLC. MITNC-1.0.
 """Print a GitHub README video embed URL from an MP4.
 
 GitHub README sanitizes HTML ``<video>``. A relative ``docs/demo.mp4`` tag is

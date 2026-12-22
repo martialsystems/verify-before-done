@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Copyright (c) 2026 Martial Systems LLC. MIT.
+# Copyright (c) 2026 Martial Systems LLC. MITNC-1.0.
 """Grok Stop hook: run vbd_gate when the agent tries to finish a turn.
 
 You do not run this. Grok does, on Stop (end of a completed turn).

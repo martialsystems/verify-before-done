@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Martial Systems LLC. MIT.
+# Copyright (c) 2026 Martial Systems LLC. MITNC-1.0.
 from __future__ import annotations
 
 import sys

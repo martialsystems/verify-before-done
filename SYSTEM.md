@@ -1,6 +1,6 @@
 # Verify Before Done: system note (2026-08-25)
 
-**Copyright (c) 2026 Martial Systems LLC.** MIT.
+**Copyright (c) 2026 Martial Systems LLC.** MITNC-1.0.
 
 This note describes the pack as implemented, not a roadmap. It is the
 research-register description of process, gates, automatic invocation, and
@@ -22,7 +22,7 @@ and [README.md](./README.md).
   `vbd_gate`, Grok Stop hook, git pre-push, JSONL log, lesson promotion, host
   Pages publisher, and the boundary with GraphForge.
 - **2026-08-19:** After a passing VBD-pack `git push`, this operator PC syncs
-  and pushes the runner into private GraphForge (`publish-gf`). Public MIT
+  and pushes the runner into private GraphForge (`publish-gf`). Public MITNC-1.0
   prose can remain; new runner bits ride the GF clone.
 
 ## 1. Object
@@ -31,7 +31,7 @@ Verify Before Done (VBD) is a finish protocol for coding assistants. The failure
 mode it targets is: one path is checked, success is reported, another entry
 point, viewport, deploy copy, or git remote still shows the previous behavior.
 
-The pack is MIT text plus a small Python gate. It is not a plugin that the host
+The pack is MITNC-1.0 text plus a small Python gate. It is not a plugin that the host
 must execute. The host injects markdown. The model can ignore prose. Repeatable
 misses are therefore also commands.
 

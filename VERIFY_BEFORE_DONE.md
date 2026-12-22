@@ -1,6 +1,6 @@
 # Verify before done
 
-**Copyright (c) 2026 Martial Systems LLC.** Released under the MIT License (see [LICENSE](./LICENSE)).
+**Copyright (c) 2026 Martial Systems LLC.** Released under the MIT + NO CLAUDE License (MITNC-1.0) (see [LICENSE](./LICENSE)).
 
 Do not report work as fixed, done, shipped, or ready to try until the process below is finished and the report section is filled in.
 

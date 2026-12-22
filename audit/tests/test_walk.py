@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Martial Systems LLC. MIT License, see LICENSE.
+# Copyright (c) 2026 Martial Systems LLC. MIT + NO CLAUDE License (MITNC-1.0), see LICENSE.
 """Walk scheduler: hang cases from the 1.6.0 bug report must terminate."""
 from datetime import datetime, timedelta, timezone
 

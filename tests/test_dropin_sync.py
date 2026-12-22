@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Martial Systems LLC. MIT.
+# Copyright (c) 2026 Martial Systems LLC. MITNC-1.0.
 """Fail closed if a drop-in omits the laws the short surfaces must share."""
 
 from __future__ import annotations

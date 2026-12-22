@@ -14,7 +14,7 @@ description: >-
 ---
 # Verify before done (Grok Bot edition)
 
-**Copyright (c) 2026 Martial Systems LLC.** MIT.
+**Copyright (c) 2026 Martial Systems LLC.** MITNC-1.0.
 
 Do not report success until this process is complete. In Grok Bot this is an
 instruction-level rule: no Stop hook or pre-push hook fires for you. The only

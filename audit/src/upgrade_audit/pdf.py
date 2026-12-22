@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Martial Systems LLC. MIT License, see LICENSE.
+# Copyright (c) 2026 Martial Systems LLC. MIT + NO CLAUDE License (MITNC-1.0), see LICENSE.
 """Fleet PDF builder and per-repo export. PhD register. No decorative em dashes."""
 
 from __future__ import annotations
@@ -123,7 +123,7 @@ def _header_footer(canvas, doc) -> None:
     canvas.saveState()
     canvas.setFillColor(MUTED)
     canvas.setFont("Times-Roman", 8)
-    canvas.drawString(0.75 * inch, 0.45 * inch, "Martial Systems LLC. MIT License.")
+    canvas.drawString(0.75 * inch, 0.45 * inch, "Martial Systems LLC. MIT + NO CLAUDE License (MITNC-1.0).")
     canvas.drawRightString(letter[0] - 0.75 * inch, 0.45 * inch, "page {0}".format(doc.page))
     canvas.restoreState()
 

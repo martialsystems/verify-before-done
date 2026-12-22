@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Martial Systems LLC. MIT License, see LICENSE.
+# Copyright (c) 2026 Martial Systems LLC. MIT + NO CLAUDE License (MITNC-1.0), see LICENSE.
 """Open a new Grok TUI with the queued walk. Does not spawn auditors itself."""
 
 from __future__ import annotations
@@ -66,7 +66,7 @@ def write_launch_script(script: Path, *, grok: Path, cwd: Path, prompt: str) -> 
     script.parent.mkdir(parents=True, exist_ok=True)
     body = (
         "#!/bin/bash\n"
-        "# Copyright (c) 2026 Martial Systems LLC. MIT License, see LICENSE.\n"
+        "# Copyright (c) 2026 Martial Systems LLC. MIT + NO CLAUDE License (MITNC-1.0), see LICENSE.\n"
         "set -euo pipefail\n"
         "cd {0}\n"
         "exec {1} --cwd {2} {3}\n"

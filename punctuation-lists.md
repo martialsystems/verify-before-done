@@ -1,6 +1,6 @@
 # Punctuation (all assistant writing)
 
-**Copyright (c) 2026 Martial Systems LLC.** MIT.
+**Copyright (c) 2026 Martial Systems LLC.** MITNC-1.0.
 
 **Scope:** every surface the assistant writes: chat replies, README/docs, commit
 messages, PR text, code comments, config comments, generated drafts, and PDF

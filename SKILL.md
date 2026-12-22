@@ -15,7 +15,7 @@ description: >
 
 # Verify before done
 
-**Copyright (c) 2026 Martial Systems LLC.** MIT.
+**Copyright (c) 2026 Martial Systems LLC.** MITNC-1.0.
 
 Do not report success until this process is complete.
 

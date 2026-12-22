@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Upgrade Audit (Verify Before Done audit module, MIT)**
+**Upgrade Audit (Verify Before Done audit module, MITNC-1.0)**
 
 **Effective date:** August 17, 2026
 **Last updated:** October 16, 2026
